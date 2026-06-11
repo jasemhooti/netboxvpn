@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-Content 'C:\\\\Users\\\\jasemhooti\\\\Desktop\\\\NetboxVPN-Backend-Source\\\\app\\\\routers\\\\app_api.py' -Tail 30\")",
+      "Read(//c/Users/jasemhooti/Desktop/NetboxVPN-Backend-Source/**)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('app/routers/app_api.py', encoding='utf-8'\\).read\\(\\)\\); print\\('syntax OK'\\)\")"
+    ]
+  }
+}

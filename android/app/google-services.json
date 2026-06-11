@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551876943042",
+    "project_id": "netboxvpn-78acb",
+    "storage_bucket": "netboxvpn-78acb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551876943042:android:d464918d0ba96c73f42f5b",
+        "android_client_info": {
+          "package_name": "com.netboxvpn.netboxvpn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcDcF8nNLtiMe1yz1sVMHPHnG-9Jz7itI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

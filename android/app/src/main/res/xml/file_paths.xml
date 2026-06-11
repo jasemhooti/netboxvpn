@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- مسیر خارجی اختصاصی اپ (getExternalFilesDir) -->
+    <external-files-path name="external_files" path="." />
+    <!-- مسیر داخلی اپ -->
+    <files-path name="internal_files" path="." />
+    <!-- cache -->
+    <cache-path name="cache" path="." />
+    <external-cache-path name="external_cache" path="." />
+</paths>
